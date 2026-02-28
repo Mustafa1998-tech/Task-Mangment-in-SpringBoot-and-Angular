@@ -1,0 +1,162 @@
+/* Task Items and Priority/Status Colors */
+.task-item.completed {
+  background: linear-gradient(135deg, rgba(46, 125, 50, 0.05) 0%, rgba(46, 125, 50, 0.1) 100%);
+  border-left: 4px solid var(--status-completed);
+}
+
+.task-item.in-progress {
+  background: linear-gradient(135deg, rgba(33, 150, 243, 0.05) 0%, rgba(33, 150, 243, 0.1) 100%);
+  border-left: 4px solid var(--status-in-progress);
+}
+
+.task-item.todo {
+  background: linear-gradient(135deg, rgba(189, 189, 189, 0.05) 0%, rgba(189, 189, 189, 0.1) 100%);
+  border-left: 4px solid var(--status-todo);
+}
+
+.task-item.priority-high {
+  border-left: 4px solid var(--priority-high);
+}
+
+.task-item.priority-medium {
+  border-left: 4px solid var(--priority-medium);
+}
+
+.task-item.priority-low {
+  border-left: 4px solid var(--priority-low);
+}
+
+.task-checkbox:checked {
+  background: var(--status-completed);
+  border-color: var(--status-completed);
+}
+
+.task-text {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--dark);
+}
+
+.task-meta {
+  display: block;
+  font-size: 12px;
+  color: var(--neutral-gray);
+  margin-top: 0.5rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.task-meta .priority {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  margin-right: 0.5rem;
+}
+
+.task-meta .priority.high {
+  background: var(--priority-high);
+  color: var(--white);
+}
+
+.task-meta .priority.medium {
+  background: var(--priority-medium);
+  color: var(--white);
+}
+
+.task-meta .priority.low {
+  background: var(--priority-low);
+  color: var(--white);
+}
+
+.task-meta .status {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.task-meta .status.completed {
+  background: var(--status-completed);
+  color: var(--white);
+}
+
+.task-meta .status.in-progress {
+  background: var(--status-in-progress);
+  color: var(--white);
+}
+
+.task-meta .status.todo {
+  background: var(--status-todo);
+  color: var(--dark);
+}
+
+.task-text.completed {
+  color: var(--neutral-gray);
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+/* Action Buttons */
+.edit-btn {
+  background: var(--priority-medium);
+  color: var(--white);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+  margin-right: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--shadow-light);
+}
+
+.edit-btn:hover {
+  background: #E67E00;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-corporate);
+}
+
+.delete-btn {
+  background: var(--priority-high);
+  color: var(--white);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: var(--shadow-light);
+}
+
+.delete-btn:hover {
+  background: #E63946;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-corporate);
+}
+
+/* No Tasks State */
+.no-tasks {
+  text-align: center;
+  padding: 4rem 2rem;
+  color: var(--neutral-gray);
+  font-size: 16px;
+  font-weight: 500;
+  background: linear-gradient(135deg, var(--light-gray), #e5e7eb);
+  border-radius: 12px;
+  border: 2px dashed var(--neutral-gray);
+  opacity: 0.7;
+}
